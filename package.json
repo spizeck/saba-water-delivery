@@ -29,7 +29,7 @@
     "check": "npm run format:check && npm run lint && npm run typecheck && npm run test && npm run build"
   },
   "dependencies": {
-    "@sentry/nextjs": "^10.78.0",
+    "@sentry/nextjs": "^11.28.0",
     "firebase": "^13.4.0",
     "firebase-admin": "^13.10.0",
     "next": "16.5.3",
@@ -52,7 +52,7 @@
     "eslint": "^9.39.5",
     "eslint-config-next": "16.5.3",
     "eslint-config-prettier": "^10.1.8",
-    "firebase-tools": "^15.37.0",
+    "firebase-tools": "^15.40.0",
     "prettier": "^3.10.1",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
